@@ -167,7 +167,7 @@ genai-career-chatbot/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/AkshithaBandi/genai-career-chatbot.git
+git clone https://github.com/vishnu680/genai-career-chatbot.git
 
 cd genai-career-chatbot
 ```
