@@ -340,15 +340,15 @@ Through this project I learned:
 
 # 👨‍💻 Author
 
-### Akshitha Dhakshayani
+### Vishnu Kant Singh
 
 B.Tech – Artificial Intelligence & Machine Learning  
 
 🔗 LinkedIn  
-https://www.linkedin.com/in/akshitha-dhakshayani-57b0892bb/
+https://www.linkedin.com/in/vishnu-kant-singh-823a1b450
 
 🔗 GitHub  
-https://github.com/AkshithaBandi
+https://github.com/vishnu680
 
 ---
 
